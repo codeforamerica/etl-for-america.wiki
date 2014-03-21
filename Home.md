@@ -1,25 +1,32 @@
 Welcome to the "ETL for America" wiki!
 
-### Blog Posts
-- ETL for America (from [@daguar]())
-
-### General Resources
+### High-Level Resources (blog posts, articles)
+- ["ETL for America"](http://daguar.github.io/2014/03/17/etl-for-america/) (blog post from [@daguar](https://github.com/daguar) at Code for America)
+- [Data plumbers, or "opening your data: have you checked your pipes?"](http://sunlightfoundation.com/blog/2014/03/21/data-plumbers/) (blog post from [@boblannon](https://github.com/boblannon) at the Sunlight Foundation/Labs)
 - ["Data integration cheat sheet"](http://support.socrata.com/entries/27415567-Data-Integration-Cheat-Sheet-Options-for-publishing-data-to-Socrata-) from Socrata (comparison of different ETL strategies)
 - [Webinar: "Introduction to integration"](http://support.socrata.com/entries/24978167-Now-Available-Video-Replay-From-July-25th-2013-Introduction-to-Integration) 
 
 ### Tools
 
 #### ETL Frameworks/GUIs
-- Kettle Pentaho (open source ETL software)
- - Chicago Chief Data Officer's office uses this
- - Hello World on the wiki: http://wiki.pentaho.com/display/EAI/03.+Hello+World+Example#How does it work?
-- Knime (open source ETL): http://www.knime.org/ 
-- Safe FME (proprietary, paid ETL; used in GIS world): http://www.safe.com/ 
+- [Kettle Pentaho](http://community.pentaho.com/projects/data-integration/) (open source ETL software)
+ - Nota bene: Chicago Chief Data Officer's office uses this
+ - ["Hello World" tutorial](http://wiki.pentaho.com/display/EAI/03.+Hello+World+Example#How does it work?)
+- [Knime](http://www.knime.org/) (open source ETL)
+- [Safe FME](http://www.safe.com/) (proprietary, paid ETL; used in GIS world)
+
+#### Command Line Tools
+- [csvkit](http://csvkit.readthedocs.org/en/latest/): a suite of utilities for converting to and working with CSV, the king of tabular file formats
+- [Reconcile-csv](http://okfnlabs.org/reconcile-csv/): joins datasets with fuzzy matching.
 
 #### Other Tools
-- Socrata DataSync (open source small Java app for scheduling uploads to Socrata)
- - Download https://github.com/socrata/datasync/releases/tag/0.3
- - Basic job tutorial: http://support.socrata.com/entries/24241271-Setting-up-a-basic-DataSync-job 
-- Windows Job Scheduler
-- Vagrant (for running *nix inside a Windows place)
- - Dave's steps for getting it set up: https://github.com/daguar/netfile-etl/issues/2 
+- OpenRefine (formerly Google Refine, GUI for doing data cleaning/transformations)
+ - Tutorial: ["How a Table Becomes a Data Set: OpenRefine"](http://digital.cityofchicago.org/index.php/how-a-table-becomes-a-dataset-openrefine/) from [ChicagoDigital](http://digital.cityofchicago.org/)
+- [Data pipes](http://okfnlabs.org/blog/2013/12/05/view-csv-with-data-pipes.html): provides fast (pre) viewing of CSV files in your browser (and you can share the result by just copying a URL)
+- Socrata DataSync: open source small Java app for scheduling uploads to Socrata
+ - [Download](https://github.com/socrata/datasync/releases/tag/0.3)
+ - [Basic job tutorial](http://support.socrata.com/entries/24241271-Setting-up-a-basic-DataSync-job)
+- Windows Task Scheduler
+- Vagrant
+ - For easily running Linux/Unix on a Windows computer
+ - Dave's steps for getting it set up: https://github.com/daguar/netfile-etl/issues/2
