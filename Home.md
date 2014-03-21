@@ -20,13 +20,12 @@ Welcome to the "ETL for America" wiki!
 - [Reconcile-csv](http://okfnlabs.org/reconcile-csv/): joins datasets with fuzzy matching.
 
 #### Other Tools
-- OpenRefine (formerly Google Refine, GUI for doing data cleaning/transformations)
+- [OpenRefine](http://openrefine.org/) (formerly Google Refine, GUI for doing data cleaning/transformations)
  - Tutorial: ["How a Table Becomes a Data Set: OpenRefine"](http://digital.cityofchicago.org/index.php/how-a-table-becomes-a-dataset-openrefine/) from [ChicagoDigital](http://digital.cityofchicago.org/)
 - [Data pipes](http://okfnlabs.org/blog/2013/12/05/view-csv-with-data-pipes.html): provides fast (pre) viewing of CSV files in your browser (and you can share the result by just copying a URL)
-- Socrata DataSync: open source small Java app for scheduling uploads to Socrata
- - [Download](https://github.com/socrata/datasync/releases/tag/0.3)
+- [Socrata DataSync](https://github.com/socrata/datasync/): open source small Java app for scheduling uploads to Socrata
  - [Basic job tutorial](http://support.socrata.com/entries/24241271-Setting-up-a-basic-DataSync-job)
 - Windows Task Scheduler
-- Vagrant
+- [Vagrant](http://vagrantup.com/)
  - For easily running Linux/Unix on a Windows computer
  - Dave's steps for getting it set up: https://github.com/daguar/netfile-etl/issues/2
