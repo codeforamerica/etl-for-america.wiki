@@ -29,3 +29,5 @@ Welcome to the "ETL for America" wiki!
 - [Vagrant](http://vagrantup.com/)
  - For easily running Linux/Unix on a Windows computer
  - Dave's steps for getting it set up: https://github.com/daguar/netfile-etl/issues/2
+- [If This Then That](https://ifttt.com/)
+ - Pipe data from one service to another, no coding needed
