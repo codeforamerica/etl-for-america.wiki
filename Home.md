@@ -14,6 +14,7 @@ Welcome to the "ETL for America" wiki!
  - ["Hello World" tutorial](http://wiki.pentaho.com/display/EAI/03.+Hello+World+Example#How does it work?)
 - [Knime](http://www.knime.org/) (open source ETL)
 - [Safe FME](http://www.safe.com/) (proprietary, paid ETL; used in GIS world)
+- [Talend Open Studio for Data Integration](http://www.talend.com/resource/etl.html) (open source ETL)
 
 #### Command Line Tools
 - [csvkit](http://csvkit.readthedocs.org/en/latest/): a suite of utilities for converting to and working with CSV, the king of tabular file formats
