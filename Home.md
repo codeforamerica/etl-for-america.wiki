@@ -15,6 +15,7 @@ Welcome to the "ETL for America" wiki!
 - [Knime](http://www.knime.org/) (open source ETL)
 - [Safe FME](http://www.safe.com/) (proprietary, paid ETL; used in GIS world)
 - [Talend Open Studio for Data Integration](http://www.talend.com/resource/etl.html) (open source ETL)
+- [Pupa.rb](https://github.com/opennorth/pupa-ruby) (open source Ruby data scraping framework, by/for civic hackers)
 
 #### Command Line Tools
 - [csvkit](http://csvkit.readthedocs.org/en/latest/): a suite of utilities for converting to and working with CSV, the king of tabular file formats
