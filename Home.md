@@ -20,6 +20,7 @@ Welcome to the "ETL for America" wiki!
 #### Command Line Tools
 - [csvkit](http://csvkit.readthedocs.org/en/latest/): a suite of utilities for converting to and working with CSV, the king of tabular file formats
 - [Reconcile-csv](http://okfnlabs.org/reconcile-csv/): joins datasets with fuzzy matching.
+- [csvdedupe](https://github.com/datamade/csvdedupe): command line tool for deduplicating datasets, i.e. finding records that refer to the same thing ("John Locke" and "Johnny Locke")
 
 #### Other Tools
 - [OpenRefine](http://openrefine.org/) (formerly Google Refine, GUI for doing data cleaning/transformations)
