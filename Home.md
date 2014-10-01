@@ -10,7 +10,7 @@ Welcome to the "ETL for America" wiki!
 
 #### ETL Frameworks/GUIs
 - [Kettle Pentaho](http://community.pentaho.com/projects/data-integration/) (open source ETL software)
- - Nota bene: Chicago Chief Data Officer's office uses this
+ - City of Chicago's [Kettle framework](https://github.com/Chicago/open-data-etl-utility-kit)
  - ["Hello World" tutorial](http://wiki.pentaho.com/display/EAI/03.+Hello+World+Example#How does it work?)
 - [Knime](http://www.knime.org/) (open source ETL)
 - [Safe FME](http://www.safe.com/) (proprietary, paid ETL; used in GIS world)
