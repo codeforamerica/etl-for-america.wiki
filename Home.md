@@ -22,6 +22,7 @@ Welcome to the "ETL for America" wiki!
 - [Reconcile-csv](http://okfnlabs.org/reconcile-csv/): joins datasets with fuzzy matching.
 - [csvdedupe](https://github.com/datamade/csvdedupe): command line tool for deduplicating datasets, i.e. finding records that refer to the same thing ("John Locke" and "Johnny Locke")
 - [ddl-generator](https://github.com/catherinedevlin/ddl-generator): generates DDL SQL (and optionally inserts) to move CSV, JSON, XML, etc. into relational databases
+
 #### Other Tools
 - [OpenRefine](http://openrefine.org/) (formerly Google Refine, GUI for doing data cleaning/transformations)
  - Tutorial: ["How a Table Becomes a Data Set: OpenRefine"](http://digital.cityofchicago.org/index.php/how-a-table-becomes-a-dataset-openrefine/) from [ChicagoDigital](http://digital.cityofchicago.org/)
